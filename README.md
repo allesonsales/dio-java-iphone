@@ -2,7 +2,7 @@
 
 Este projeto simula o funcionamento básico de um iphone, com as interfaces: **Telefone, Reprodutor músical e navegador**. Implementadas em uma **classe principal chamada Iphone**.
 
-![Diagrama UML](diagrama-iphone.png)
+![Diagrama UML](UML.png)
 
 ## Funcionalidades
 
@@ -25,5 +25,6 @@ Este projeto simula o funcionamento básico de um iphone, com as interfaces: **T
     adicionarNovaAba()
 
 - Autor:
+
 
 [Linkedin](https://www.linkedin.com/in/allesonsales/)
